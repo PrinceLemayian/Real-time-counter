@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 7px 10px rgba(0, 0, 0, 0.01);
+  width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 2rem;
+}
+
+h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.6rem;
+  color: #555;
+}
+
+#text-input {
+  height: 150px;
+  border-radius: 1rem;
+  border: 1px solid #919191;
+  font-size: 1rem;
+  resize: vertical;
+  outline: none;
+  padding: 1rem;
+}
